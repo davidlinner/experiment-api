@@ -4,6 +4,7 @@ node_modules
 
 #ide
 .idea
+*.iml
 
 #ai
 .claude

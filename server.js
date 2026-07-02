@@ -3,9 +3,11 @@
 const path = require('path');
 const crypto = require('crypto');
 const express = require('express');
+const cors = require('cors');
 
 const app = express();
 app.use(express.json());
+app.use(cors());
 
 const PORT = process.env.PORT || 3000;
 const SPEC_PATH = path.join(__dirname, 'openapi.yaml');
